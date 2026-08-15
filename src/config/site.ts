@@ -1,0 +1,27 @@
+export const siteConfig = {
+  name: 'Kyoto Funilaria & Pintura',
+  shortName: 'Kyoto',
+  tagline: 'Da chapa à pista.',
+  locale: 'pt-BR',
+  timezone: 'America/Sao_Paulo',
+  phoneDisplay: '(11) 99968-6677',
+  phoneE164: '5511999686677',
+  instagramHandle: '@kyoto.funilaria',
+  instagramUrl: 'https://www.instagram.com/kyoto.funilaria/',
+  address: {
+    street: 'Av. Professor Manoel José Pedroso, 853',
+    district: 'Parque Bahia',
+    city: 'Cotia',
+    region: 'SP',
+    postalCode: '06717-100',
+    country: 'BR',
+  },
+  hours: [{ days: 'Seg–Sex', opens: '08:00', closes: '18:00' }],
+  verification: {
+    contact: 'pending-confirmation',
+    address: 'pending-confirmation',
+    hours: 'pending-confirmation',
+    instagram: 'pending-confirmation',
+  },
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000',
+} as const
